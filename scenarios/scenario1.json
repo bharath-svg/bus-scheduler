@@ -1,0 +1,199 @@
+{
+  "battery_range": 240,
+  "charging_time_minutes": 25,
+  "speed_kmph": 60,
+  "route": {
+    "segments": [
+      {
+        "from": "Bengaluru",
+        "to": "A",
+        "distance": 100
+      },
+      {
+        "from": "A",
+        "to": "B",
+        "distance": 120
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "distance": 100
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "distance": 120
+      },
+      {
+        "from": "D",
+        "to": "Kochi",
+        "distance": 100
+      }
+    ]
+  },
+  "stations": [
+    {
+      "id": "A",
+      "chargers": 1
+    },
+    {
+      "id": "B",
+      "chargers": 1
+    },
+    {
+      "id": "C",
+      "chargers": 1
+    },
+    {
+      "id": "D",
+      "chargers": 1
+    }
+  ],
+  "weights": {
+    "individual": 1.0,
+    "operator": 1.0,
+    "overall": 1.0
+  },
+  "buses": [
+    {
+      "id": "BK-01",
+      "operator": "kpn",
+      "departure_time": "19:00",
+      "origin": "Bengaluru",
+      "destination": "Kochi"
+    },
+    {
+      "id": "BK-02",
+      "operator": "freshbus",
+      "departure_time": "19:15",
+      "origin": "Bengaluru",
+      "destination": "Kochi"
+    },
+    {
+      "id": "BK-03",
+      "operator": "flixbus",
+      "departure_time": "19:30",
+      "origin": "Bengaluru",
+      "destination": "Kochi"
+    },
+    {
+      "id": "BK-04",
+      "operator": "kpn",
+      "departure_time": "19:45",
+      "origin": "Bengaluru",
+      "destination": "Kochi"
+    },
+    {
+      "id": "BK-05",
+      "operator": "freshbus",
+      "departure_time": "20:00",
+      "origin": "Bengaluru",
+      "destination": "Kochi"
+    },
+    {
+      "id": "BK-06",
+      "operator": "flixbus",
+      "departure_time": "20:15",
+      "origin": "Bengaluru",
+      "destination": "Kochi"
+    },
+    {
+      "id": "BK-07",
+      "operator": "kpn",
+      "departure_time": "20:30",
+      "origin": "Bengaluru",
+      "destination": "Kochi"
+    },
+    {
+      "id": "BK-08",
+      "operator": "freshbus",
+      "departure_time": "20:45",
+      "origin": "Bengaluru",
+      "destination": "Kochi"
+    },
+    {
+      "id": "BK-09",
+      "operator": "flixbus",
+      "departure_time": "21:00",
+      "origin": "Bengaluru",
+      "destination": "Kochi"
+    },
+    {
+      "id": "BK-10",
+      "operator": "kpn",
+      "departure_time": "21:15",
+      "origin": "Bengaluru",
+      "destination": "Kochi"
+    },
+    {
+      "id": "KB-01",
+      "operator": "freshbus",
+      "departure_time": "19:00",
+      "origin": "Kochi",
+      "destination": "Bengaluru"
+    },
+    {
+      "id": "KB-02",
+      "operator": "flixbus",
+      "departure_time": "19:15",
+      "origin": "Kochi",
+      "destination": "Bengaluru"
+    },
+    {
+      "id": "KB-03",
+      "operator": "kpn",
+      "departure_time": "19:30",
+      "origin": "Kochi",
+      "destination": "Bengaluru"
+    },
+    {
+      "id": "KB-04",
+      "operator": "freshbus",
+      "departure_time": "19:45",
+      "origin": "Kochi",
+      "destination": "Bengaluru"
+    },
+    {
+      "id": "KB-05",
+      "operator": "flixbus",
+      "departure_time": "20:00",
+      "origin": "Kochi",
+      "destination": "Bengaluru"
+    },
+    {
+      "id": "KB-06",
+      "operator": "kpn",
+      "departure_time": "20:15",
+      "origin": "Kochi",
+      "destination": "Bengaluru"
+    },
+    {
+      "id": "KB-07",
+      "operator": "freshbus",
+      "departure_time": "20:30",
+      "origin": "Kochi",
+      "destination": "Bengaluru"
+    },
+    {
+      "id": "KB-08",
+      "operator": "flixbus",
+      "departure_time": "20:45",
+      "origin": "Kochi",
+      "destination": "Bengaluru"
+    },
+    {
+      "id": "KB-09",
+      "operator": "kpn",
+      "departure_time": "21:00",
+      "origin": "Kochi",
+      "destination": "Bengaluru"
+    },
+    {
+      "id": "KB-10",
+      "operator": "freshbus",
+      "departure_time": "21:15",
+      "origin": "Kochi",
+      "destination": "Bengaluru"
+    }
+  ]
+}
