@@ -50,9 +50,9 @@
     }
   ],
   "weights": {
-    "individual": 1.0,
-    "operator": 5.0,
-    "overall": 1.0
+    "individual": 5.0,
+    "operator": 2.0,
+    "overall": 0.5
   },
   "buses": [
     {
@@ -107,21 +107,21 @@
     {
       "id": "BK-08",
       "operator": "freshbus",
-      "departure_time": "20:03",
+      "departure_time": "19:56",
       "origin": "Bengaluru",
       "destination": "Kochi"
     },
     {
       "id": "BK-09",
       "operator": "flixbus",
-      "departure_time": "20:18",
+      "departure_time": "20:04",
       "origin": "Bengaluru",
       "destination": "Kochi"
     },
     {
       "id": "BK-10",
       "operator": "kpn",
-      "departure_time": "20:33",
+      "departure_time": "20:12",
       "origin": "Bengaluru",
       "destination": "Kochi"
     },
@@ -177,21 +177,21 @@
     {
       "id": "KB-08",
       "operator": "flixbus",
-      "departure_time": "20:03",
+      "departure_time": "19:56",
       "origin": "Kochi",
       "destination": "Bengaluru"
     },
     {
       "id": "KB-09",
       "operator": "kpn",
-      "departure_time": "20:18",
+      "departure_time": "20:04",
       "origin": "Kochi",
       "destination": "Bengaluru"
     },
     {
       "id": "KB-10",
       "operator": "freshbus",
-      "departure_time": "20:33",
+      "departure_time": "20:12",
       "origin": "Kochi",
       "destination": "Bengaluru"
     }
